@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Size;
 
 public class RegistrationForm {
     @NotBlank(message = "姓名不能为空")
-    @Size(min = 2, max = 20, message = "姓名长度应为2到20个字符")
+    @Size(min = 1, max = 20, message = "姓名长度应为2到20个字符")
     private String name;
 
     @NotBlank(message = "身份证号不能为空")
@@ -15,7 +15,7 @@ public class RegistrationForm {
     private String idCard;
 
     @NotBlank(message = "手机号不能为空")
-    @Pattern(regexp = "1[3-9]\\d{9}", message = "手机号格式不正确")
+    @Pattern(regexp = "1\\d{10}", message = "手机号格式不正确")
     private String phone;
 
     @NotBlank(message = "请选择报名场次")
