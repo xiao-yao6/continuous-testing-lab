@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>报名管理</title>
+  <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="page-shell wide">
+  <header class="page-header split-header">
+    <div>
+      <p class="eyebrow">ADMIN</p>
+      <h1>报名管理</h1>
+    </div>
+    <form th:action="@{/logout}" method="post"><button class="secondary" type="submit">退出登录</button></form>
+  </header>
+
+  <section class="card">
+    <table data-testid="registration-table">
+      <thead><tr><th>报名编号</th><th>姓名</th><th>手机号</th><th>场次</th></tr></thead>
+      <tbody>
+        <tr th:each="item : ${registrations}">
+          <td th:text="${item.registrationNo}"></td>
+          <td th:text="${item.name}"></td>
+          <td th:text="${item.phone}"></td>
+          <td th:text="${item.sessionId}"></td>
+        </tr>
+        <tr th:if="${#lists.isEmpty(registrations)}"><td colspan="4">暂无报名记录</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+</body>
+</html>

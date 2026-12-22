@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-08T13:49:32.426Z",
+  "node": "v24.22.3",
+  "os": "darwin",
+  "arch": "arm64",
+  "formSourceSha256": "c28b9d19327e40d0ae878c122a0e5058833a62f050004d355f30ffbba6192fd7",
+  "retries": 0,
+  "workers": 1,
+  "baseURL": "http://127.0.0.1:18080"
+}

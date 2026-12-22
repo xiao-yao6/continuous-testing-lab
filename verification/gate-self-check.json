@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "all-pass",
+    "exitCode": 0
+  },
+  {
+    "scenario": "missing-result",
+    "exitCode": 1
+  },
+  {
+    "scenario": "skipped",
+    "exitCode": 1
+  },
+  {
+    "scenario": "flaky",
+    "exitCode": 1
+  },
+  {
+    "scenario": "empty",
+    "exitCode": 1
+  }
+]

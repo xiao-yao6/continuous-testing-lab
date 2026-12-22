@@ -1,0 +1,47 @@
+[
+  {
+    "id": "TC_UI_02",
+    "name": "1字姓名被拒绝",
+    "value": "甲",
+    "field": "name",
+    "error": "姓名长度应为2到20个字符",
+    "method": "边界值",
+    "req": "REQ-01"
+  },
+  {
+    "id": "TC_UI_03",
+    "name": "2字姓名可报名",
+    "value": "甲乙",
+    "field": "name",
+    "error": null,
+    "method": "边界值",
+    "req": "REQ-01"
+  },
+  {
+    "id": "TC_UI_04",
+    "name": "20字姓名可报名",
+    "value": "测测测测测测测测测测测测测测测测测测测测",
+    "field": "name",
+    "error": null,
+    "method": "边界值",
+    "req": "REQ-01"
+  },
+  {
+    "id": "TC_UI_05",
+    "name": "21字姓名被拒绝",
+    "value": "测测测测测测测测测测测测测测测测测测测测测",
+    "field": "name",
+    "error": "姓名长度应为2到20个字符",
+    "method": "边界值",
+    "req": "REQ-01"
+  },
+  {
+    "id": "TC_UI_06",
+    "name": "12开头手机号被拒绝",
+    "value": "12000000000",
+    "field": "phone",
+    "error": "手机号格式不正确",
+    "method": "无效等价类",
+    "req": "REQ-02"
+  }
+]

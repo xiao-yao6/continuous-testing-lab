@@ -1,0 +1,152 @@
+{
+  "pass": true,
+  "scope": "自动化门禁，不代替人工缺陷与风险审核",
+  "total": 17,
+  "planned": 17,
+  "required": 17,
+  "firstPass": 17,
+  "firstPassRate": 1,
+  "failed": 0,
+  "skipped": 0,
+  "flaky": 0,
+  "globalErrors": 0,
+  "reasons": [],
+  "tests": [
+    {
+      "id": "TC_API_01",
+      "title": "TC_API_01 REQ-03 HTTP表单报名成功 @P0",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_API_02",
+      "title": "TC_API_02 REQ-01 服务端拒绝1字姓名 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_API_03",
+      "title": "TC_API_03 REQ-02 服务端拒绝12开头手机号 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_01",
+      "title": "TC_UI_01 REQ-03 正常报名 @P0",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_02",
+      "title": "TC_UI_02 REQ-01 1字姓名被拒绝 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_03",
+      "title": "TC_UI_03 REQ-01 2字姓名可报名 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_04",
+      "title": "TC_UI_04 REQ-01 20字姓名可报名 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_05",
+      "title": "TC_UI_05 REQ-01 21字姓名被拒绝 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_06",
+      "title": "TC_UI_06 REQ-02 12开头手机号被拒绝 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_07",
+      "title": "TC_UI_07 REQ-04 重复报名 @P0",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_08",
+      "title": "TC_UI_08 REQ-05 最后一个名额与满额拒绝 @P0",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_09",
+      "title": "TC_UI_09 REQ-06 不同意须知不得报名 @P1",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_UI_10",
+      "title": "TC_UI_10 REQ-07 未登录访问管理页转到登录 @P0",
+      "project": "chromium",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_L10N_01",
+      "title": "TC_L10N_01 REQ-08 同一UTC时刻在两地正确显示 @P1",
+      "project": "locale-zh",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_L10N_02",
+      "title": "TC_L10N_02 REQ-08 长文案在390px视口可操作 @P1",
+      "project": "locale-zh",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_L10N_01",
+      "title": "TC_L10N_01 REQ-08 同一UTC时刻在两地正确显示 @P1",
+      "project": "locale-en",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    },
+    {
+      "id": "TC_L10N_02",
+      "title": "TC_L10N_02 REQ-08 长文案在390px视口可操作 @P1",
+      "project": "locale-en",
+      "status": "expected",
+      "first": "passed",
+      "attempts": 1
+    }
+  ]
+}

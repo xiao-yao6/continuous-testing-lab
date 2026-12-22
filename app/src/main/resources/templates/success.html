@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>报名成功</title>
+  <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="page-shell narrow">
+  <section class="card success-card">
+    <p class="success-mark" aria-hidden="true">✓</p>
+    <h1>报名成功</h1>
+    <p>请保存报名编号，本实验用于核对本次报名结果。</p>
+    <dl class="result-list">
+      <div><dt>报名编号</dt><dd data-testid="registration-no" th:text="${registration.registrationNo}"></dd></div>
+      <div><dt>姓名</dt><dd th:text="${registration.name}"></dd></div>
+      <div><dt>手机号</dt><dd data-testid="masked-phone" th:text="${registration.maskedPhone}"></dd></div>
+    </dl>
+    <a class="button-link" th:href="@{/register}">返回报名页</a>
+  </section>
+</main>
+</body>
+</html>

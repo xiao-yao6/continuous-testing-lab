@@ -1,0 +1,11 @@
+﻿项目,实际配置,核验方式
+操作系统,,
+CPU与内存,,
+Java版本,,java -version
+Maven版本,,mvn -version
+Node版本,,node --version
+Playwright版本,,npx playwright --version
+浏览器版本,,
+应用提交或源码摘要,,reports/run-info.json
+数据库,H2内存库,app/src/main/resources/application.yml
+数据复位,每例前reset且workers=1,playwright.config.ts

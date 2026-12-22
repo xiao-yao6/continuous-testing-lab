@@ -1,0 +1,7 @@
+node_modules/
+app/target/
+reports/
+test-results/
+evidence/runs/
+.DS_Store
+.idea/

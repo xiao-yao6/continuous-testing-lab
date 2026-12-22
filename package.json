@@ -1,0 +1,26 @@
+{
+  "name": "registration-continuous-testing-lab",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "build": "mvn -B -f app/pom.xml clean package",
+    "test": "playwright test",
+    "test:gate": "node scripts/test-gate.mjs",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report reports/html",
+    "gate": "node scripts/gate.mjs",
+    "seed": "node scripts/variant.mjs seeded",
+    "restore": "node scripts/variant.mjs fixed",
+    "archive": "node scripts/archive.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1"
+  }
+}

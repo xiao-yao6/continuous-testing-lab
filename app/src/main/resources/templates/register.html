@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线报名系统</title>
+  <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="page-shell">
+  <header class="page-header">
+    <p class="eyebrow">JAVA WEB DEMO</p>
+    <h1>在线报名</h1>
+    <p>请选择场次并填写真实格式的测试数据。课堂实验不得使用真实个人信息。</p>
+  </header>
+
+  <section class="card" aria-labelledby="form-title">
+    <h2 id="form-title">报名信息</h2>
+    <form th:action="@{/register}" th:object="${registrationForm}" method="post" novalidate>
+      <div class="error-summary" data-testid="form-error"
+           th:if="${#fields.hasGlobalErrors()}"
+           th:each="err : ${#fields.globalErrors()}" th:text="${err}"></div>
+      <div class="field">
+        <label for="name">姓名</label>
+        <input id="name" th:field="*{name}" autocomplete="name" data-testid="name-input">
+        <p class="field-error" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></p>
+      </div>
+
+      <div class="field">
+        <label for="idCard">身份证号</label>
+        <input id="idCard" th:field="*{idCard}" maxlength="18" data-testid="id-card-input">
+        <p class="field-error" th:if="${#fields.hasErrors('idCard')}" th:errors="*{idCard}"></p>
+      </div>
+
+      <div class="field">
+        <label for="phone">手机号</label>
+        <input id="phone" th:field="*{phone}" inputmode="numeric" maxlength="12" data-testid="phone-input">
+        <p class="field-error" th:if="${#fields.hasErrors('phone')}" th:errors="*{phone}"></p>
+      </div>
+
+      <div class="field">
+        <label for="sessionId">报名场次</label>
+        <select id="sessionId" th:field="*{sessionId}" data-testid="session-select">
+          <option value="">请选择</option>
+          <option th:each="course : ${sessions}" th:value="${course.id}"
+                  th:text="|${course.name} 剩余 ${course.remaining} 个名额|">
+          </option>
+        </select>
+        <p class="field-error" th:if="${#fields.hasErrors('sessionId')}" th:errors="*{sessionId}"></p>
+      </div>
+
+      <div class="check-row">
+        <input id="agreed" type="checkbox" th:field="*{agreed}">
+        <label for="agreed">同意报名须知</label>
+      </div>
+      <p class="field-error" th:if="${#fields.hasErrors('agreed')}" th:errors="*{agreed}"></p>
+
+      <button type="submit" data-testid="submit-button">提交报名</button>
+    </form>
+  </section>
+
+  <p class="secondary-link"><a th:href="@{/login}">管理员登录</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+[
+  {
+    "project": "chromium",
+    "id": "TC_UI_01"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_02"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_03"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_04"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_05"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_06"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_07"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_08"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_09"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_UI_10"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_API_01"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_API_02"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_API_03"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_STU_03"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_STU_01"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_STU_02"
+  },
+  {
+    "project": "chromium",
+    "id": "TC_STU_04"
+  },
+  {
+    "project": "locale-zh",
+    "id": "TC_L10N_01"
+  },
+  {
+    "project": "locale-zh",
+    "id": "TC_L10N_02"
+  },
+  {
+    "project": "locale-en",
+    "id": "TC_L10N_01"
+  },
+  {
+    "project": "locale-en",
+    "id": "TC_L10N_02"
+  }
+]

@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>报名时间本地化组件</title><style>body{font:18px system-ui;background:#f1f5f9;color:#173a53;margin:0;padding:20px}main{max-width:620px;margin:auto;background:white;padding:24px;border-radius:16px}h1{font-size:26px}button{font:inherit;white-space:normal;overflow-wrap:anywhere;max-width:100%;padding:12px;border:0;border-radius:8px;background:#007f82;color:white}p{overflow-wrap:anywhere}</style></head><body><main><h1 id="title"></h1><p id="scope"></p><p><span id="label"></span><time id="deadline" datetime="2026-06-01T00:30:00Z"></time></p><button id="action" type="button"></button><p id="confirmation" role="status"></p></main><script>
+const english = navigator.language.toLowerCase().startsWith('en');
+document.documentElement.lang=english?'en-US':'zh-CN';
+const t=english?{title:'Registration deadline',scope:'Localization lab component',label:'Closes at: ',button:'Confirm that I have read the registration deadline',ok:'Deadline acknowledged'}:{title:'报名截止时间',scope:'本地化实验组件',label:'截止时间：',button:'我已阅读并确认报名截止时间',ok:'已确认截止时间'};
+document.title=t.title;document.querySelector('#title').textContent=t.title;document.querySelector('#scope').textContent=t.scope;document.querySelector('#label').textContent=t.label;document.querySelector('#action').textContent=t.button;
+const date = new Date('2026-06-01T00:30:00Z');
+const parts=Object.fromEntries(new Intl.DateTimeFormat(english?'en-US':'zh-CN',{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date).map(p=>[p.type,p.value]));
+document.querySelector('#deadline').textContent=english?`${parts.month}/${parts.day}/${parts.year} ${parts.hour}:${parts.minute}`:`${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute}`;
+document.querySelector('#action').onclick=()=>document.querySelector('#confirmation').textContent=t.ok;
+</script></body></html>
